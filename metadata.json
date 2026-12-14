@@ -1,0 +1,6 @@
+{
+  "name": "Vodafone Script Generator",
+  "description": "Generator voor OneFixed en CNOIP SBC configuratiescripts",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
